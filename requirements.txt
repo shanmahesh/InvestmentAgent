@@ -1,0 +1,38 @@
+# LangGraph and LangChain
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-anthropic>=0.3.0
+langchain-openai>=0.2.0
+
+# Vector DB
+qdrant-client>=1.11.0
+fastembed>=0.3.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Web scraping and parsing (for financial data)
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+requests>=2.31.0
+
+# Web search
+tavily-python>=0.3.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Async support
+aiohttp>=3.9.0
+
+# Typing
+pydantic>=2.0.0
+
+# Optional: Financial data APIs
+yfinance>=0.2.0
+alpha-vantage>=2.3.0
+
+# UI
+streamlit>=1.28.0

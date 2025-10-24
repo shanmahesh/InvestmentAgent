@@ -1,0 +1,102 @@
+[
+  {
+    "id": "Q1",
+    "question": "What was Tesla’s total revenue in fiscal year 2024?",
+    "answer": "Tesla’s total revenue in fiscal year 2024 was approximately US$97.69 billion. :contentReference[oaicite:1]{index=1}"
+  },
+  {
+    "id": "Q2",
+    "question": "What was Tesla’s GAAP net income for the year ended December 31, 2024?",
+    "answer": "Tesla’s GAAP net income for the year ended December 31, 2024 was approximately US$7.09 billion. :contentReference[oaicite:2]{index=2}"
+  },
+  {
+    "id": "Q3",
+    "question": "What was Tesla’s automotive gross margin for total automotive in 2024?",
+    "answer": "Tesla’s gross margin for total automotive decreased to 18.4% in the year ended December 31, 2024. :contentReference[oaicite:3]{index=3}"
+  },
+  {
+    "id": "Q4",
+    "question": "What was Tesla’s gross margin for the energy generation and storage segment in 2024?",
+    "answer": "The gross margin for Tesla’s energy generation and storage segment increased to 26.2% in 2024. :contentReference[oaicite:4]{index=4}"
+  },
+  {
+    "id": "Q5",
+    "question": "How much did Tesla spend on research and development (R&D) expense in 2024?",
+    "answer": "Tesla’s research and development expense in 2024 was US$4,540 million (US$4.54 billion). :contentReference[oaicite:5]{index=5}"
+  },
+  {
+    "id": "Q6",
+    "question": "What was Tesla’s selling, general and administrative (SG&A) expense in 2024?",
+    "answer": "Tesla’s SG&A expense in 2024 was US$5,150 million (US$5.15 billion). :contentReference[oaicite:6]{index=6}"
+  },
+  {
+    "id": "Q7",
+    "question": "How much did Tesla recognise as restructuring and other expense in 2024?",
+    "answer": "Tesla recognised US$684 million for restructuring and other expense in 2024. :contentReference[oaicite:7]{index=7}"
+  },
+  {
+    "id": "Q8",
+    "question": "What was Tesla’s interest income in 2024 and how did it change from 2023?",
+    "answer": "Tesla’s interest income in 2024 was US$1,569 million (US$1.569 billion), an increase of US$503 million (47 %) from 2023. :contentReference[oaicite:8]{index=8}"
+  },
+  {
+    "id": "Q9",
+    "question": "What was the effective tax rate for Tesla in 2024?",
+    "answer": "Tesla’s effective tax rate in 2024 was 20%. :contentReference[oaicite:9]{index=9}"
+  },
+  {
+    "id": "Q10",
+    "question": "How much cash and cash equivalents did Tesla have as of December 31, 2024?",
+    "answer": "As of December 31, 2024, Tesla had US$16.14 billion in cash and cash equivalents. :contentReference[oaicite:10]{index=10}"
+  },
+  {
+    "id": "Q11",
+    "question": "How much short-term investments did Tesla have as of December 31, 2024?",
+    "answer": "As of December 31, 2024, Tesla had US$20.42 billion in short-term investments. :contentReference[oaicite:11]{index=11}"
+  },
+  {
+    "id": "Q12",
+    "question": "What was the outstanding aggregate principal amount of indebtedness of Tesla as of December 31, 2024?",
+    "answer": "As of December 31, 2024, Tesla had US$7.91 billion in aggregate principal amount of indebtedness. :contentReference[oaicite:12]{index=12}"
+  },
+  {
+    "id": "Q13",
+    "question": "What was Tesla’s net cash provided by operating activities in 2024?",
+    "answer": "Tesla’s net cash provided by operating activities in 2024 was US$14,923 million (US$14.923 billion). :contentReference[oaicite:13]{index=13}"
+  },
+  {
+    "id": "Q14",
+    "question": "What was Tesla’s capital expenditures in 2024?",
+    "answer": "Tesla’s capital expenditures for the year ended December 31, 2024 were US$11,340 million (US$11.34 billion). :contentReference[oaicite:14]{index=14}"
+  },
+  {
+    "id": "Q15",
+    "question": "How many shares of Tesla’s common stock were outstanding as of January 22, 2025?",
+    "answer": "As of January 22, 2025, Tesla had 3,216,517,037 shares of its common stock outstanding. :contentReference[oaicite:15]{index=15}"
+  },
+  {
+    "id": "Q16",
+    "question": "By how much did Tesla’s cost of automotive sales revenue decrease in 2024 compared to 2023?",
+    "answer": "Tesla’s cost of automotive sales revenue decreased by US$3.25 billion (5 %) in 2024 compared to 2023. :contentReference[oaicite:16]{index=16}"
+  },
+  {
+    "id": "Q17",
+    "question": "What was the increase in Tesla’s services and other revenue cost in 2024 compared to 2023?",
+    "answer": "Tesla’s cost of services and other revenue increased by US$2.09 billion (27 %) in 2024 compared to 2023. :contentReference[oaicite:17]{index=17}"
+  },
+  {
+    "id": "Q18",
+    "question": "What was the increase in the energy generation and storage revenue for Tesla in 2024 compared to 2023?",
+    "answer": "Tesla’s energy generation and storage revenue increased by US$4.05 billion (67 %) in 2024 compared to 2023. :contentReference[oaicite:18]{index=18}"
+  },
+  {
+    "id": "Q19",
+    "question": "What percentage of Tesla’s revenue did R&D expense represent in 2024?",
+    "answer": "In 2024, Tesla’s R&D expense represented approximately 5 % of revenues. :contentReference[oaicite:19]{index=19}"
+  },
+  {
+    "id": "Q20",
+    "question": "How did Tesla’s automotive & services and other segment gross margin change in 2024 compared to 2023?",
+    "answer": "Tesla’s gross margin for the automotive & services and other segment decreased from 18.2 % in 2023 to 16.9 % in 2024. :contentReference[oaicite:20]{index=20}"
+  }
+]
