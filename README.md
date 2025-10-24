@@ -32,7 +32,7 @@ An AI-powered investment research assistant that provides comprehensive financia
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/InvestmentAgent.git
+git clone https://github.com/shanmahesh/InvestmentAgent.git
 cd InvestmentAgent
 ```
 
