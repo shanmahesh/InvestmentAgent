@@ -68,8 +68,8 @@ Edit `.env` with your configuration:
 # Option 1: OpenAI (Recommended)
 OPENAI_API_KEY=sk-your-openai-api-key-here
 
-# Option 2: Anthropic Claude
-ANTHROPIC_API_KEY=sk-ant-your-anthropic-key-here
+# Option 2: Anthropic Claude (Not needed)
+# ANTHROPIC_API_KEY=sk-ant-your-anthropic-key-here
 
 # Vector Database Configuration
 # For local development
